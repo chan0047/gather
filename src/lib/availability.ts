@@ -8,3 +8,9 @@ export const timeSlots: TimeSlot[] = [
   { id: "sat-morning", label: "Saturday morning" },
   { id: "sun-afternoon", label: "Sunday afternoon" },
 ];
+
+export type ParticipantResponse = {
+  id: string;
+  participantName: string;
+  selectedSlotIds: string[];
+};
